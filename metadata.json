@@ -1,0 +1,6 @@
+{
+  "name": "Sary's Club - Football Training Management",
+  "description": "Configurable, modular, and scalable private football training and player development management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
